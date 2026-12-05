@@ -8,18 +8,17 @@
 
 /* Begin PBXBuildFile section */
 		A04EAC2B2BA441B500C49DC0 /* AgentExecutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A04EAC2A2BA441B500C49DC0 /* AgentExecutor.swift */; };
-		A08CC7552BA373E9007A8248 /* LangChainDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A08CC7542BA373E9007A8248 /* LangChainDemoApp.swift */; };
+		A063BF0030C454BE00C74395 /* LangGraph in Frameworks */ = {isa = PBXBuildFile; productRef = A063BEFF30C454BE00C74395 /* LangGraph */; };
+		A08CC7552BA373E9007A8248 /* FundationModelDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A08CC7542BA373E9007A8248 /* FundationModelDemoApp.swift */; };
 		A08CC7572BA373E9007A8248 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A08CC7562BA373E9007A8248 /* ContentView.swift */; };
 		A08CC7592BA373EA007A8248 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A08CC7582BA373EA007A8248 /* Assets.xcassets */; };
 		A08CC75C2BA373EA007A8248 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A08CC75B2BA373EA007A8248 /* Preview Assets.xcassets */; };
-		A0D23D862BA718D400CFF615 /* LangGraph in Frameworks */ = {isa = PBXBuildFile; productRef = A0D23D852BA718D400CFF615 /* LangGraph */; };
-		A0E162E22BA7187800AC563D /* LangChain in Frameworks */ = {isa = PBXBuildFile; productRef = A0E162E12BA7187800AC563D /* LangChain */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		A04EAC2A2BA441B500C49DC0 /* AgentExecutor.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AgentExecutor.swift; sourceTree = "<group>"; };
-		A08CC7512BA373E9007A8248 /* LangChainDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LangChainDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		A08CC7542BA373E9007A8248 /* LangChainDemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LangChainDemoApp.swift; sourceTree = "<group>"; };
+		A08CC7512BA373E9007A8248 /* FundationModelDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FundationModelDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A08CC7542BA373E9007A8248 /* FundationModelDemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FundationModelDemoApp.swift; sourceTree = "<group>"; };
 		A08CC7562BA373E9007A8248 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		A08CC7582BA373EA007A8248 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A08CC75B2BA373EA007A8248 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
@@ -31,8 +30,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A0E162E22BA7187800AC563D /* LangChain in Frameworks */,
-				A0D23D862BA718D400CFF615 /* LangGraph in Frameworks */,
+				A063BF0030C454BE00C74395 /* LangGraph in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -42,7 +40,7 @@
 		A08CC7482BA373E9007A8248 = {
 			isa = PBXGroup;
 			children = (
-				A08CC7532BA373E9007A8248 /* LangChainDemo */,
+				A08CC7532BA373E9007A8248 /* FundationModelDemo */,
 				A08CC7522BA373E9007A8248 /* Products */,
 				A08CC7622BA37487007A8248 /* Frameworks */,
 			);
@@ -51,21 +49,21 @@
 		A08CC7522BA373E9007A8248 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				A08CC7512BA373E9007A8248 /* LangChainDemo.app */,
+				A08CC7512BA373E9007A8248 /* FundationModelDemo.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		A08CC7532BA373E9007A8248 /* LangChainDemo */ = {
+		A08CC7532BA373E9007A8248 /* FundationModelDemo */ = {
 			isa = PBXGroup;
 			children = (
 				A04EAC2A2BA441B500C49DC0 /* AgentExecutor.swift */,
-				A08CC7542BA373E9007A8248 /* LangChainDemoApp.swift */,
+				A08CC7542BA373E9007A8248 /* FundationModelDemoApp.swift */,
 				A08CC7562BA373E9007A8248 /* ContentView.swift */,
 				A08CC7582BA373EA007A8248 /* Assets.xcassets */,
 				A08CC75A2BA373EA007A8248 /* Preview Content */,
 			);
-			path = LangChainDemo;
+			path = FundationModelDemo;
 			sourceTree = "<group>";
 		};
 		A08CC75A2BA373EA007A8248 /* Preview Content */ = {
@@ -87,9 +85,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		A08CC7502BA373E9007A8248 /* LangChainDemo */ = {
+		A08CC7502BA373E9007A8248 /* FundationModelDemo */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A08CC75F2BA373EA007A8248 /* Build configuration list for PBXNativeTarget "LangChainDemo" */;
+			buildConfigurationList = A08CC75F2BA373EA007A8248 /* Build configuration list for PBXNativeTarget "FundationModelDemo" */;
 			buildPhases = (
 				A08CC74D2BA373E9007A8248 /* Sources */,
 				A08CC74E2BA373E9007A8248 /* Frameworks */,
@@ -99,13 +97,12 @@
 			);
 			dependencies = (
 			);
-			name = LangChainDemo;
+			name = FundationModelDemo;
 			packageProductDependencies = (
-				A0E162E12BA7187800AC563D /* LangChain */,
-				A0D23D852BA718D400CFF615 /* LangGraph */,
+				A063BEFF30C454BE00C74395 /* LangGraph */,
 			);
-			productName = LangChainDemo;
-			productReference = A08CC7512BA373E9007A8248 /* LangChainDemo.app */;
+			productName = FundationModelDemo;
+			productReference = A08CC7512BA373E9007A8248 /* FundationModelDemo.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -116,14 +113,14 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1530;
-				LastUpgradeCheck = 1530;
+				LastUpgradeCheck = 2720;
 				TargetAttributes = {
 					A08CC7502BA373E9007A8248 = {
 						CreatedOnToolsVersion = 15.3;
 					};
 				};
 			};
-			buildConfigurationList = A08CC74C2BA373E9007A8248 /* Build configuration list for PBXProject "LangChainDemo" */;
+			buildConfigurationList = A08CC74C2BA373E9007A8248 /* Build configuration list for PBXProject "FundationModelDemo" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -133,13 +130,13 @@
 			);
 			mainGroup = A08CC7482BA373E9007A8248;
 			packageReferences = (
-				A04EAC2C2BA4572E00C49DC0 /* XCLocalSwiftPackageReference "../../langchain-swift" */,
+				A063BEFE30C454BE00C74395 /* XCLocalSwiftPackageReference "../../LangGraph-Swift" */,
 			);
 			productRefGroup = A08CC7522BA373E9007A8248 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				A08CC7502BA373E9007A8248 /* LangChainDemo */,
+				A08CC7502BA373E9007A8248 /* FundationModelDemo */,
 			);
 		};
 /* End PBXProject section */
@@ -162,7 +159,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				A08CC7572BA373E9007A8248 /* ContentView.swift in Sources */,
-				A08CC7552BA373E9007A8248 /* LangChainDemoApp.swift in Sources */,
+				A08CC7552BA373E9007A8248 /* FundationModelDemoApp.swift in Sources */,
 				A04EAC2B2BA441B500C49DC0 /* AgentExecutor.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -205,6 +202,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 48J595L9BX;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -228,6 +226,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -268,6 +267,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 48J595L9BX;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -284,6 +284,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -296,8 +297,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"LangChainDemo/Preview Content\"";
-				DEVELOPMENT_TEAM = 48J595L9BX;
+				DEVELOPMENT_ASSET_PATHS = "\"FundationModelDemo/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -325,8 +325,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"LangChainDemo/Preview Content\"";
-				DEVELOPMENT_TEAM = 48J595L9BX;
+				DEVELOPMENT_ASSET_PATHS = "\"FundationModelDemo/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -350,7 +349,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		A08CC74C2BA373E9007A8248 /* Build configuration list for PBXProject "LangChainDemo" */ = {
+		A08CC74C2BA373E9007A8248 /* Build configuration list for PBXProject "FundationModelDemo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A08CC75D2BA373EA007A8248 /* Debug */,
@@ -359,7 +358,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A08CC75F2BA373EA007A8248 /* Build configuration list for PBXNativeTarget "LangChainDemo" */ = {
+		A08CC75F2BA373EA007A8248 /* Build configuration list for PBXNativeTarget "FundationModelDemo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A08CC7602BA373EA007A8248 /* Debug */,
@@ -371,20 +370,16 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		A04EAC2C2BA4572E00C49DC0 /* XCLocalSwiftPackageReference "../../langchain-swift" */ = {
+		A063BEFE30C454BE00C74395 /* XCLocalSwiftPackageReference "../../LangGraph-Swift" */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = "../../langchain-swift";
+			relativePath = "../../LangGraph-Swift";
 		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		A0D23D852BA718D400CFF615 /* LangGraph */ = {
+		A063BEFF30C454BE00C74395 /* LangGraph */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = LangGraph;
-		};
-		A0E162E12BA7187800AC563D /* LangChain */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = LangChain;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
